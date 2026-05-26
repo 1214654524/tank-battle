@@ -63,3 +63,4 @@ python -m http.server 8080
 ## 许可证
 
 MIT License
+在线试玩：https://1214654524.github.io/tank-battle/
